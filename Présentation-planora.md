@@ -1,0 +1,1 @@
+[Présentation planora.pdf](https://github.com/user-attachments/files/36439610/Presentation.planora.pdf)
